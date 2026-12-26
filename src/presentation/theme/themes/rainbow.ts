@@ -1,0 +1,45 @@
+import type { ThemeDefinition } from '../types';
+
+const accents = ['#FF5A5F', '#FF9F1C', '#FFC93C', '#3BCEAC', '#3A86FF', '#7B61FF', '#C75DEB'];
+
+export const rainbow: ThemeDefinition = {
+  id: 'rainbow',
+  name: 'Rainbow',
+  emoji: '🌈',
+  light: {
+    background: '#FFF9F0',
+    backgroundAlt: '#FFF1E0',
+    surface: '#FFFFFF',
+    surfaceAlt: '#FFF4E6',
+    text: '#2B2250',
+    textMuted: '#6E6890',
+    border: '#F1E4D3',
+    primary: '#7B61FF',
+    onPrimary: '#FFFFFF',
+    danger: '#E5484D',
+    success: '#2FB58C',
+    overlay: 'rgba(23,16,48,0.55)',
+    shadow: 'rgba(91,62,160,0.18)',
+    accents,
+    hero: ['#FF8A8E', '#FFB84D', '#FFE07A', '#7FE3C6', '#7FB2FF', '#B9A6FF'],
+    wash: ['#FFF9F0', '#FFF3F7'],
+  },
+  dark: {
+    background: '#15122B',
+    backgroundAlt: '#1D1938',
+    surface: '#241F45',
+    surfaceAlt: '#2C2652',
+    text: '#F6F2FF',
+    textMuted: '#B3ABD6',
+    border: '#3A3366',
+    primary: '#9D8BFF',
+    onPrimary: '#15122B',
+    danger: '#FF6B70',
+    success: '#4FD1A5',
+    overlay: 'rgba(5,3,15,0.7)',
+    shadow: 'rgba(0,0,0,0.45)',
+    accents: ['#FF6F74', '#FFAE45', '#FFD666', '#4FD8B7', '#5C9BFF', '#9480FF', '#D57BF0'],
+    hero: ['#5B2A6E', '#7A3B5C', '#7D5A2E', '#2E6A5F', '#2D4C86', '#4B3A8C'],
+    wash: ['#15122B', '#1C1533'],
+  },
+};

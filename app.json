@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "rainbow-play",
+    "name": "Rainbow Play",
     "slug": "rainbow-play",
     "version": "1.0.0",
-    "orientation": "portrait",
+    "orientation": "default",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true
     },
@@ -19,7 +19,22 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "output": "single",
+      "bundler": "metro",
+      "name": "Rainbow Play",
+      "shortName": "Rainbow Play",
+      "themeColor": "#FF5A5F",
+      "backgroundColor": "#FFF9F0"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-image",
+      "expo-font"
+    ],
+    "scheme": "rainbowplay",
+    "experiments": {
+      "typedRoutes": false
     }
   }
 }
