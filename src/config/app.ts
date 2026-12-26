@@ -24,6 +24,9 @@ export const APP_CONFIG = {
   autoNextSeconds: 6,
   saveProgressEverySeconds: 5,
 
+  /** Topics shown first on Home, each with a videos row and a Shorts row. */
+  featuredTopics: ['Alphabet', 'Counting'],
+
   /** Storage keys are prefixed so a future backend or second app can share storage safely. */
   storagePrefix: 'rp:',
 } as const;

@@ -26,6 +26,7 @@ import { usePlaybackTracking } from '../player/usePlaybackTracking';
 import { VideoPlayer } from '../player/VideoPlayer';
 import { webStyle } from '../motion/webStyle';
 import { useTheme } from '../theme/ThemeProvider';
+import { videoMenu } from '../videoMenu/videoMenu';
 
 const selectTimesUp = (s: { timesUp: boolean }) => s.timesUp;
 /** How far (px) or how fast a swipe must go to change Short. */
@@ -45,13 +46,15 @@ const WHEEL_MIN_STEP_MS = 450;
  * The moment a swipe starts it pauses and fades out (no sound leaks into the next Short).
  * When the list settles on a new Short, the same player loads it (no new player to build).
  */
-export function ShortsScreen({ startId, onBack }: { startId?: string; onBack?: () => void } = {}) {
+export function ShortsScreen({ startId, topic, onBack }: { startId?: string; topic?: string; onBack?: () => void } = {}) {
   const t = useTheme();
   const insets = useSafeAreaInsets();
   const params = useLocalSearchParams<{ start?: string }>();
   const start = startId ?? params.start;
   const { library, screenTime } = useServices();
-  const { shorts } = useStore(library);
+  const { shorts: allShorts } = useStore(library);
+  // Opened from a topic (e.g. Alphabet): swipe through that topic's Shorts only.
+  const shorts = useMemo(() => (topic ? allShorts.filter((v) => v.topic === topic) : allShorts), [allShorts, topic]);
   const timesUp = useStoreValue(screenTime, selectTimesUp);
   const focused = useIsFocused();
   const [height, setHeight] = useState(0);
@@ -306,10 +309,25 @@ export function ShortsScreen({ startId, onBack }: { startId?: string; onBack?: (
 
           {onBack ? (
             <View style={[styles.back, { top: insets.top + 12 }]}>
-              <IconButton name="arrow-back" label="Back to all Shorts" onPress={onBack} background="rgba(255,255,255,0.9)" color={t.colors.primary} />
+              <IconButton
+                name="arrow-back"
+                label="Back to all Shorts"
+                onPress={onBack}
+                background="rgba(255,255,255,0.9)"
+                color={t.colors.primary}
+              />
             </View>
           ) : null}
           <View style={styles.side}>
+            {current ? (
+              <IconButton
+                name="ellipsis-vertical"
+                label={`More options for ${current.title}`}
+                onPress={() => videoMenu.open(current)}
+                background="rgba(255,255,255,0.9)"
+                color={t.colors.primary}
+              />
+            ) : null}
             {active > 0 ? (
               <IconButton
                 name="chevron-up"
