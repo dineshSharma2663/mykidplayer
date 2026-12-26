@@ -9,11 +9,11 @@ const EMOJI: Record<string, string> = {
   'Good Habits, Values & Safety': '🌟',
   'General Learning': '🎒',
   'Cartoon Episodes': '📺',
-  'Alphabet & Phonics': '🔤',
+  Alphabet: '🔤',
   'World Around Us': '🌍',
   'Fruits, Vegetables & Food': '🍎',
   'Craft, Art & Play': '🎨',
-  'Numbers & Maths': '🔢',
+  Counting: '🔢',
   'Colours & Shapes': '🔷',
 };
 
@@ -23,3 +23,21 @@ const hash = (s: string) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >
 export function topicStyle(topic: string, colors: Palette) {
   return { emoji: EMOJI[topic] ?? '🎬', color: colors.accents[hash(topic) % colors.accents.length] };
 }
+
+const SHORT: Record<string, string> = {
+  'Rhymes & Songs': 'Rhymes',
+  'Festivals & Holidays': 'Festivals',
+  'Animals & Nature': 'Animals',
+  'Stories & Moral Tales': 'Stories',
+  'General Knowledge & Quiz': 'Quiz',
+  'Good Habits, Values & Safety': 'Good Habits',
+  'General Learning': 'Learning',
+  'Cartoon Episodes': 'Cartoons',
+  'World Around Us': 'World',
+  'Fruits, Vegetables & Food': 'Food',
+  'Craft, Art & Play': 'Crafts',
+  'Colours & Shapes': 'Shapes',
+};
+
+/** A one-word name for small screens (the full name is kept for screen readers). */
+export const shortTopicName = (topic: string): string => SHORT[topic] ?? topic;

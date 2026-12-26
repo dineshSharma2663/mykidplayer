@@ -20,6 +20,7 @@ import { useStore, useStoreValue } from '../hooks/useStore';
 import { usePlaybackTracking } from '../player/usePlaybackTracking';
 import { VideoPlayer } from '../player/VideoPlayer';
 import { useTheme } from '../theme/ThemeProvider';
+import { MoreButton } from '../videoMenu/MoreButton';
 
 const selectTimesUp = (s: { timesUp: boolean }) => s.timesUp;
 
@@ -47,7 +48,6 @@ export function WatchScreen() {
 
   const tracking = usePlaybackTracking(video?.id ?? '');
   const startAt = useMemo(() => (video ? progress.resumeAt(video.id) : 0), [progress, video]);
-
 
   if (video?.kind === 'short') return <Redirect href={`/short/${video.id}`} />;
   if (!video || !isPlayable(video)) {
@@ -80,13 +80,27 @@ export function WatchScreen() {
         onEnded={() => setEndedId(video.id)}
         {...tracking}
       />
-      {ended && next ? <EndCard next={next} onPlay={() => go(next)} onReplay={() => { setEndedId(null); setReplay((n) => n + 1); }} /> : null}
+      {ended && next ? (
+        <EndCard
+          next={next}
+          onPlay={() => go(next)}
+          onReplay={() => {
+            setEndedId(null);
+            setReplay((n) => n + 1);
+          }}
+        />
+      ) : null}
     </View>
   );
 
   const details = (
     <View style={styles.details}>
-      <AppText variant="title">{video.title}</AppText>
+      <View style={styles.titleRow}>
+        <AppText variant="title" style={styles.flex}>
+          {video.title}
+        </AppText>
+        <MoreButton video={video} size={40} />
+      </View>
       <View style={styles.metaRow}>
         <AppText muted>{video.channel}</AppText>
         <TopicChip topic={video.topic} onPress={() => router.push(`/topic/${encodeURIComponent(video.topic)}`)} />
@@ -142,23 +156,37 @@ export function WatchScreen() {
 
 function UpNextRow({ video, onPress }: { video: Video; onPress: () => void }) {
   const t = useTheme();
+  // The ⋮ button sits beside the row's button, not inside it.
   return (
-    <Pressable
-      onPress={onPress}
-      accessibilityRole="button"
-      accessibilityLabel={`Play ${video.title}`}
-      style={({ pressed }) => [styles.row, { backgroundColor: pressed ? t.colors.surfaceAlt : t.colors.surface, borderRadius: t.radius.md }]}
-    >
-      <Image source={{ uri: thumbnailUrl(video.id, 'mq') }} style={[styles.rowThumb, { borderRadius: t.radius.sm }]} contentFit="cover" recyclingKey={video.id} />
-      <View style={styles.rowText}>
-        <AppText variant="label" numberOfLines={2}>
-          {video.title}
-        </AppText>
-        <AppText variant="caption" muted numberOfLines={1}>
-          {[video.channel, formatDuration(video.durationSec)].filter(Boolean).join(' · ')}
-        </AppText>
+    <View style={styles.rowWrap}>
+      <Pressable
+        onPress={onPress}
+        accessibilityRole="button"
+        accessibilityLabel={`Play ${video.title}`}
+        style={({ pressed }) => [
+          styles.row,
+          { backgroundColor: pressed ? t.colors.surfaceAlt : t.colors.surface, borderRadius: t.radius.md },
+        ]}
+      >
+        <Image
+          source={{ uri: thumbnailUrl(video.id, 'mq') }}
+          style={[styles.rowThumb, { borderRadius: t.radius.sm }]}
+          contentFit="cover"
+          recyclingKey={video.id}
+        />
+        <View style={styles.rowText}>
+          <AppText variant="label" numberOfLines={2}>
+            {video.title}
+          </AppText>
+          <AppText variant="caption" muted numberOfLines={1}>
+            {[video.channel, formatDuration(video.durationSec)].filter(Boolean).join(' · ')}
+          </AppText>
+        </View>
+      </Pressable>
+      <View style={styles.rowMore}>
+        <MoreButton video={video} />
       </View>
-    </Pressable>
+    </View>
   );
 }
 
@@ -202,9 +230,13 @@ const styles = StyleSheet.create({
   playerFrame: { overflow: 'hidden', shadowOpacity: 1, shadowRadius: 20, shadowOffset: { width: 0, height: 10 } },
   side: { width: 360, gap: 10 },
   details: { gap: 8 },
+  titleRow: { flexDirection: 'row', alignItems: 'flex-start', gap: 8 },
+  flex: { flex: 1 },
   metaRow: { flexDirection: 'row', alignItems: 'center', gap: 10, flexWrap: 'wrap' },
   list: { gap: 10 },
-  row: { flexDirection: 'row', gap: 12, padding: 8, alignItems: 'center' },
+  rowWrap: { justifyContent: 'center' },
+  row: { flexDirection: 'row', gap: 12, padding: 8, paddingRight: 44, alignItems: 'center' },
+  rowMore: { position: 'absolute', right: 6 },
   rowThumb: { width: 128, aspectRatio: 16 / 9 },
   rowText: { flex: 1, gap: 2 },
   end: { alignItems: 'center', justifyContent: 'center', gap: 8, padding: 12 },

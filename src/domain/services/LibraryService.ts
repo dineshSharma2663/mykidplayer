@@ -1,4 +1,5 @@
 import { isPlayable, type Video } from '../entities/Video';
+import { canonicalTopic } from '../logic/topics';
 import type { KeyValueStore, LibrarySource, SearchIndex } from '../ports';
 import { Store } from '../shared/Store';
 
@@ -134,11 +135,12 @@ export class LibraryService extends Store<LibraryState> {
 
   private publish(): void {
     const seedIds = new Set(this.seed.map((v) => v.id));
-    const merged = this.seed.map((v) => this.local[v.id] ?? v);
+    const merged = this.seed.map((v) => withCurrentTopics(this.local[v.id] ?? v));
     // Videos added on this device come first, newest first.
     const added = Object.values(this.local)
       .filter((v) => !seedIds.has(v.id))
-      .sort((a, b) => (b.addedAt ?? '').localeCompare(a.addedAt ?? ''));
+      .sort((a, b) => (b.addedAt ?? '').localeCompare(a.addedAt ?? ''))
+      .map(withCurrentTopics);
     const all = [...added, ...merged];
     this.byId = new Map(all.map((v) => [v.id, v]));
 
@@ -156,4 +158,12 @@ export class LibraryService extends Store<LibraryState> {
       topics: [...counts].map(([name, count]) => ({ name, count })).sort((a, b) => b.count - a.count),
     });
   }
+}
+
+/** Applies topic renames (e.g. "Alphabet & Phonics" -> "Alphabet") to a video. */
+function withCurrentTopics(v: Video): Video {
+  const topic = canonicalTopic(v.topic);
+  const topics = v.topics.map(canonicalTopic);
+  if (topic === v.topic && topics.every((x, i) => x === v.topics[i])) return v;
+  return { ...v, topic, topics: [...new Set(topics)] };
 }

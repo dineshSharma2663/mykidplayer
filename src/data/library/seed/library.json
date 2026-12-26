@@ -530,7 +530,7 @@
   "topic": "Rhymes & Songs",
   "topics": [
    "Rhymes & Songs",
-   "Alphabet & Phonics",
+   "Alphabet",
    "General Knowledge & Quiz",
    "General Learning"
   ],
@@ -559,7 +559,7 @@
   "topic": "Rhymes & Songs",
   "topics": [
    "Rhymes & Songs",
-   "Alphabet & Phonics",
+   "Alphabet",
    "General Knowledge & Quiz",
    "General Learning"
   ],
@@ -588,7 +588,7 @@
   "topic": "Rhymes & Songs",
   "topics": [
    "Rhymes & Songs",
-   "Alphabet & Phonics",
+   "Alphabet",
    "General Knowledge & Quiz",
    "General Learning"
   ],
@@ -617,7 +617,7 @@
   "topic": "Rhymes & Songs",
   "topics": [
    "Rhymes & Songs",
-   "Alphabet & Phonics",
+   "Alphabet",
    "General Knowledge & Quiz",
    "General Learning"
   ],
@@ -643,9 +643,9 @@
   "kind": "short",
   "title": "क ख ग घ ङ सीखो 🐦 | भाग 1/7 | क से कबूतर | Hindi Varnamala #shorts",
   "channel": "The Kafal Tree",
-  "topic": "Alphabet & Phonics",
+  "topic": "Alphabet",
   "topics": [
-   "Alphabet & Phonics"
+   "Alphabet"
   ],
   "language": "Hindi",
   "embeddable": true,
@@ -1124,7 +1124,7 @@
   "topic": "Rhymes & Songs",
   "topics": [
    "Rhymes & Songs",
-   "Alphabet & Phonics",
+   "Alphabet",
    "General Learning"
   ],
   "language": "Hindi",
@@ -1414,7 +1414,7 @@
   "topic": "Rhymes & Songs",
   "topics": [
    "Rhymes & Songs",
-   "Alphabet & Phonics"
+   "Alphabet"
   ],
   "language": "English",
   "embeddable": true,
@@ -1791,9 +1791,9 @@
   "kind": "video",
   "title": "Can You Count Them All? 🔢 | Counting Game for Kids | Math quiz game",
   "channel": "ThinkyPea",
-  "topic": "Numbers & Maths",
+  "topic": "Counting",
   "topics": [
-   "Numbers & Maths",
+   "Counting",
    "General Knowledge & Quiz"
   ],
   "language": "English",
@@ -1873,9 +1873,9 @@
   "title": "Alphabet quiz | Guess The Alphabet",
   "channel": "Alpha Vibe",
   "durationSec": 1025,
-  "topic": "Alphabet & Phonics",
+  "topic": "Alphabet",
   "topics": [
-   "Alphabet & Phonics",
+   "Alphabet",
    "General Knowledge & Quiz"
   ],
   "language": "English",
@@ -2045,9 +2045,9 @@
   "title": "Can You Guess the Answer? 50 Addition & Subtraction Challenges",
   "channel": "Alpha Vibe",
   "durationSec": 797,
-  "topic": "Numbers & Maths",
+  "topic": "Counting",
   "topics": [
-   "Numbers & Maths"
+   "Counting"
   ],
   "language": "English",
   "embeddable": true,
@@ -2072,9 +2072,9 @@
   "title": "ABC for Kids | Learn English Alphabet A to Z | English Vocabulary Words",
   "channel": "Little Ducklings Academy",
   "durationSec": 238,
-  "topic": "Alphabet & Phonics",
+  "topic": "Alphabet",
   "topics": [
-   "Alphabet & Phonics",
+   "Alphabet",
    "General Learning"
   ],
   "language": "English",
@@ -2106,9 +2106,9 @@
   "title": "ABC Alphabet Animals for Kids | Learn Animal Names | Little Ducklings Academy",
   "channel": "Little Ducklings Academy",
   "durationSec": 995,
-  "topic": "Alphabet & Phonics",
+  "topic": "Alphabet",
   "topics": [
-   "Alphabet & Phonics",
+   "Alphabet",
    "Animals & Nature",
    "General Learning"
   ],
@@ -2141,9 +2141,9 @@
   "title": "Learn Animal Names for Kids | ABC Alphabet and Animals | Fun Learning for Toddlers",
   "channel": "Little Ducklings Academy",
   "durationSec": 250,
-  "topic": "Alphabet & Phonics",
+  "topic": "Alphabet",
   "topics": [
-   "Alphabet & Phonics",
+   "Alphabet",
    "Animals & Nature",
    "General Learning"
   ],
@@ -2682,9 +2682,9 @@
   "title": "Counting Numbers 1 to 20 | Number Names in English",
   "channel": "Little Ducklings Academy",
   "durationSec": 290,
-  "topic": "Numbers & Maths",
+  "topic": "Counting",
   "topics": [
-   "Numbers & Maths"
+   "Counting"
   ],
   "language": "English",
   "embeddable": true,
@@ -3350,7 +3350,7 @@
   "topic": "Festivals & Holidays",
   "topics": [
    "Festivals & Holidays",
-   "Alphabet & Phonics",
+   "Alphabet",
    "Cartoon Episodes"
   ],
   "language": "English",
@@ -3848,9 +3848,9 @@
   "title": "क ख ग घ – Ka Kha Ga Gha | क से कबूतर से ज्ञ से ज्ञानी तक | Hindi Vyanjan",
   "channel": "The Kafal Tree",
   "durationSec": 367,
-  "topic": "Alphabet & Phonics",
+  "topic": "Alphabet",
   "topics": [
-   "Alphabet & Phonics"
+   "Alphabet"
   ],
   "language": "Hindi",
   "embeddable": true,
@@ -3875,9 +3875,9 @@
   "title": "हिंदी स्वर और वर्णमाला: छोटे बच्चों के लिए सबसे सरल तरीका!",
   "channel": "The Kafal Tree",
   "durationSec": 56,
-  "topic": "Alphabet & Phonics",
+  "topic": "Alphabet",
   "topics": [
-   "Alphabet & Phonics"
+   "Alphabet"
   ],
   "language": "Hindi",
   "embeddable": true,
@@ -5581,6 +5581,1572 @@
    "enabled": false,
    "age_group": null,
    "notes": null
+  }
+ },
+ {
+  "id": "dTA-IurP-5U",
+  "kind": "short",
+  "title": "Silly Slime Soup 😝 Prank! Blippi's Messy ABC game! #shorts",
+  "channel": "Blippi",
+  "durationSec": 56,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Shorts tab",
+   "availability": "ok",
+   "found_via": "top Shorts by views, Blippi",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "CHECK: a prank/slime game more than an ABC lesson. 1,422,270 views on YouTube; matched 'ABC' in the title"
+  }
+ },
+ {
+  "id": "nY6DnoAXatI",
+  "kind": "short",
+  "title": "Blippi Loves SLIME Alphabet Soup🥣! Let's Learn the ABCs and play together! #abc #shorts",
+  "channel": "Blippi",
+  "durationSec": 56,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Shorts tab",
+   "availability": "ok",
+   "found_via": "top Shorts by views, Blippi",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "1,199,415 views on YouTube; matched 'Alphabet' in the title"
+  }
+ },
+ {
+  "id": "cB1Txmgy9IA",
+  "kind": "short",
+  "title": "💡Learn ABCS in a REAL KITCHEN 🍎! Find the letters! #shorts",
+  "channel": "Blippi",
+  "durationSec": 48,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Shorts tab",
+   "availability": "ok",
+   "found_via": "top Shorts by views, Blippi",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "960,170 views on YouTube; matched 'ABCS' in the title"
+  }
+ },
+ {
+  "id": "6jLWtmD6aUw",
+  "kind": "short",
+  "title": "How Many ICE CREAM 🍦 🔵🟣🟡 Scoops Blippi?! Learn Numbers with Yummy Treats! #shorts",
+  "channel": "Blippi",
+  "durationSec": 52,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Shorts tab",
+   "availability": "ok",
+   "found_via": "top Shorts by views, Blippi",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "18,312,271 views on YouTube; matched 'Numbers' in the title"
+  }
+ },
+ {
+  "id": "AUG7sXnJ_JE",
+  "kind": "short",
+  "title": "Learn to Count with ICE CREAM 🌈🍦! Education for Kids!",
+  "channel": "Blippi",
+  "durationSec": 52,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Shorts tab",
+   "availability": "ok",
+   "found_via": "top Shorts by views, Blippi",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "14,053,370 views on YouTube; matched 'Count with' in the title"
+  }
+ },
+ {
+  "id": "mOap9Po2L08",
+  "kind": "short",
+  "title": "Blippi Learns to Count with Colors! #Shorts",
+  "channel": "Blippi",
+  "durationSec": 20,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Shorts tab",
+   "availability": "ok",
+   "found_via": "top Shorts by views, Blippi",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "2,362,510 views on YouTube; matched 'Count with' in the title"
+  }
+ },
+ {
+  "id": "4cn-J8Bxq6k",
+  "kind": "short",
+  "title": "Blippi Learns to Count Candy Dino Eggs! 123 Count with Me #shorts",
+  "channel": "Blippi",
+  "durationSec": 34,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Shorts tab",
+   "availability": "ok",
+   "found_via": "top Shorts by views, Blippi",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "2,355,656 views on YouTube; matched 'Count with' in the title"
+  }
+ },
+ {
+  "id": "1FrP29f81iI",
+  "kind": "short",
+  "title": "Counting Fish with Blippi #roblox #blippiroblox",
+  "channel": "Blippi",
+  "durationSec": 60,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Shorts tab",
+   "availability": "ok",
+   "found_via": "top Shorts by views, Blippi",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "CHECK: Roblox game footage. 2,090,997 views on YouTube; matched 'Counting' in the title"
+  }
+ },
+ {
+  "id": "zchvk3eJVXk",
+  "kind": "short",
+  "title": "ABC Song #chuchutv #nurseryrhymes #kidssongs #kidslearning #kidsshorts #abcd #abc #babysongs #kids",
+  "channel": "ChuChu TV",
+  "durationSec": 47,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Shorts tab",
+   "availability": "ok",
+   "found_via": "top Shorts by views, ChuChu TV",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "60,389,180 views on YouTube; matched 'ABC' in the title"
+  }
+ },
+ {
+  "id": "_p5ACXjwLxY",
+  "kind": "short",
+  "title": "ABC Animals Song - #Shorts #ChuChuTV #NurseryRhymes #KidsSongs #animalsongs",
+  "channel": "ChuChu TV",
+  "durationSec": 58,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Shorts tab",
+   "availability": "ok",
+   "found_via": "top Shorts by views, ChuChu TV",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "12,238,447 views on YouTube; matched 'ABC' in the title"
+  }
+ },
+ {
+  "id": "aulzuvSELg0",
+  "kind": "short",
+  "title": "Food Alphabet - E for Egg #Shorts #ChuChuTV #NurseryRhymes #learningsongs #ChuChuTV100M",
+  "channel": "ChuChu TV",
+  "durationSec": 19,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Shorts tab",
+   "availability": "ok",
+   "found_via": "top Shorts by views, ChuChu TV",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "10,551,451 views on YouTube; matched 'Alphabet' in the title"
+  }
+ },
+ {
+  "id": "Mp6JdUUUNC4",
+  "kind": "short",
+  "title": "ABC Song with Sounds #Shorts #ChuChuTV #NurseryRhymes #KidsSongs #learningsongs",
+  "channel": "ChuChu TV",
+  "durationSec": 58,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Shorts tab",
+   "availability": "ok",
+   "found_via": "top Shorts by views, ChuChu TV",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "5,638,803 views on YouTube; matched 'ABC' in the title"
+  }
+ },
+ {
+  "id": "2pVQtMceu2M",
+  "kind": "short",
+  "title": "ABC Dinosaurs #ChuChuTV #NurseryRhymes #KidsSongs #kidsshortsvideos",
+  "channel": "ChuChu TV",
+  "durationSec": 19,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Shorts tab",
+   "availability": "ok",
+   "found_via": "top Shorts by views, ChuChu TV",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "4,106,368 views on YouTube; matched 'ABC' in the title"
+  }
+ },
+ {
+  "id": "xL3100l9e1s",
+  "kind": "short",
+  "title": "The Numbers Song 1-10 -  #ChuChuTV #NumbersSong #Shorts #KidsSongs",
+  "channel": "ChuChu TV",
+  "durationSec": 56,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Shorts tab",
+   "availability": "ok",
+   "found_via": "top Shorts by views, ChuChu TV",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "23,262,377 views on YouTube; matched 'Numbers' in the title"
+  }
+ },
+ {
+  "id": "MpPfIbp3MCE",
+  "kind": "short",
+  "title": "Exercise Numbers Song Part1 #chuchutv #nurseryrhymes #babysongs #kidsshorts #kidslearning #kidsfun",
+  "channel": "ChuChu TV",
+  "durationSec": 32,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Shorts tab",
+   "availability": "ok",
+   "found_via": "top Shorts by views, ChuChu TV",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "6,783,519 views on YouTube; matched 'Numbers' in the title"
+  }
+ },
+ {
+  "id": "e5gLO0feELA",
+  "kind": "short",
+  "title": "Learn Numbers 1 to 100 - Exercise Song #ChuChuTV #NurseryRhymes #KidsSongs #kidsshortsvideos",
+  "channel": "ChuChu TV",
+  "durationSec": 26,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Shorts tab",
+   "availability": "ok",
+   "found_via": "top Shorts by views, ChuChu TV",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "3,607,392 views on YouTube; matched 'Numbers' in the title"
+  }
+ },
+ {
+  "id": "iBTjY7uGOVA",
+  "kind": "short",
+  "title": "The Alphabet Song with Noodle & Pals! #alphabet #abc #kidssongs #nurseryrhymes #noodleandpals",
+  "channel": "Super Simple Songs",
+  "durationSec": 47,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Shorts tab",
+   "availability": "ok",
+   "found_via": "top Shorts by views, Super Simple Songs",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "6,787,597 views on YouTube; matched 'Alphabet' in the title"
+  }
+ },
+ {
+  "id": "hU1qJxvriaY",
+  "kind": "short",
+  "title": "ABC Quack #shorts",
+  "channel": "Super Simple Songs",
+  "durationSec": 47,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Shorts tab",
+   "availability": "ok",
+   "found_via": "top Shorts by views, Super Simple Songs",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "6,401,094 views on YouTube; matched 'ABC' in the title"
+  }
+ },
+ {
+  "id": "2WIeziJ8Tfc",
+  "kind": "short",
+  "title": "Leap Frog Counting Craft #shorts #supersimplecrafts #diycrafts",
+  "channel": "Super Simple Songs",
+  "durationSec": 60,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Shorts tab",
+   "availability": "ok",
+   "found_via": "top Shorts by views, Super Simple Songs",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "4,824,399 views on YouTube; matched 'Counting' in the title"
+  }
+ },
+ {
+  "id": "b3frc7ofPhk",
+  "kind": "video",
+  "title": "Learn Letters for Toddlers with Blippi and the Globetrotters | The Letter B",
+  "channel": "Blippi",
+  "durationSec": 365,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, Blippi",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "33,000,000 views on YouTube; matched 'Learn Letters' in the title"
+  }
+ },
+ {
+  "id": "0OV__vhIFCI",
+  "kind": "video",
+  "title": "Learn the Alphabet with Blippi | Learn letters for Toddlers  | Letters and Toys with Blippi",
+  "channel": "Blippi",
+  "durationSec": 556,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, Blippi",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "2,000,000 views on YouTube; matched 'Alphabet' in the title"
+  }
+ },
+ {
+  "id": "9oom4JA91fA",
+  "kind": "video",
+  "title": "Learn the Alphabet for Toddlers - The Letter C Preschool Activity - Cyr Wheel",
+  "channel": "Blippi",
+  "durationSec": 249,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, Blippi",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "1,700,000 views on YouTube; matched 'Alphabet' in the title"
+  }
+ },
+ {
+  "id": "WtexxtwHeJI",
+  "kind": "video",
+  "title": "Monster Trucks for Kids - Learn Numbers and Colors",
+  "channel": "Blippi",
+  "durationSec": 260,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, Blippi",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "34,000,000 views on YouTube; matched 'Numbers' in the title"
+  }
+ },
+ {
+  "id": "xLZUI9LkzOM",
+  "kind": "video",
+  "title": "Learn to Count MONSTER TRUCKS! Numbers 1-10",
+  "channel": "Blippi",
+  "durationSec": 253,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, Blippi",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "17,000,000 views on YouTube; matched 'Numbers' in the title"
+  }
+ },
+ {
+  "id": "RKAJH9wEInY",
+  "kind": "video",
+  "title": "Numbers Song - Numbers for Kids 1 to 5",
+  "channel": "Blippi",
+  "durationSec": 443,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, Blippi",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "16,000,000 views on YouTube; matched 'Numbers' in the title"
+  }
+ },
+ {
+  "id": "-uoUbU1-yEM",
+  "kind": "video",
+  "title": "Counting 1 to 10 with Blippi: Dino Egg Hunt Adventure! | Educational Videos for Kids",
+  "channel": "Blippi",
+  "durationSec": 504,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, Blippi",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "2,300,000 views on YouTube; matched 'Counting' in the title"
+  }
+ },
+ {
+  "id": "9yDX_lH5ud0",
+  "kind": "video",
+  "title": "Count the Colors in the Rainbow in Blippi's BRAND NEW Numbers Song | Kids Educational Counting Songs",
+  "channel": "Blippi",
+  "durationSec": 126,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, Blippi",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "1,400,000 views on YouTube; matched 'Numbers' in the title"
+  }
+ },
+ {
+  "id": "zAax3z5uQ2k",
+  "kind": "video",
+  "title": "Phonics Song 2 with TWO Words in 3D - A For Airplane - ABC Alphabet Songs with Sounds for Children",
+  "channel": "ChuChu TV",
+  "durationSec": 323,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, ChuChu TV",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "2,600,000,000 views on YouTube; matched 'Phonics' in the title"
+  }
+ },
+ {
+  "id": "2n4enj6YMnw",
+  "kind": "video",
+  "title": "ChuChu TV Classics - Phonics Song with Two Words | Nursery Rhymes and Kids Songs",
+  "channel": "ChuChu TV",
+  "durationSec": 297,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, ChuChu TV",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "1,600,000,000 views on YouTube; matched 'Phonics' in the title"
+  }
+ },
+ {
+  "id": "Nkmarl4ynRM",
+  "kind": "video",
+  "title": "ABC Song with ChuChu Toy Train - Alphabet Song for Kids - ChuChu TV - Baby Taku’s World #babytaku",
+  "channel": "ChuChu TV",
+  "durationSec": 225,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, ChuChu TV",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "559,000,000 views on YouTube; matched 'ABC' in the title"
+  }
+ },
+ {
+  "id": "B5csN8gQY4E",
+  "kind": "video",
+  "title": "ABC Songs for Children - ABCD Song in Alphabet Water Park - Phonics Songs & Nursery Rhymes",
+  "channel": "ChuChu TV",
+  "durationSec": 158,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, ChuChu TV",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "301,000,000 views on YouTube; matched 'ABC' in the title"
+  }
+ },
+ {
+  "id": "KBoyNMSkhHo",
+  "kind": "video",
+  "title": "Food Alphabet ABC Phonics Song - A For Apple Pie - ChuChu TV Toddler Learning Videos",
+  "channel": "ChuChu TV",
+  "durationSec": 448,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, ChuChu TV",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "105,000,000 views on YouTube; matched 'Alphabet' in the title"
+  }
+ },
+ {
+  "id": "fHqjNHxmB7c",
+  "kind": "video",
+  "title": "ChuChu TV Numbers Song - NEW Short Version - Number Rhymes For Children",
+  "channel": "ChuChu TV",
+  "durationSec": 252,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, ChuChu TV",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "2,200,000,000 views on YouTube; matched 'Numbers' in the title"
+  }
+ },
+ {
+  "id": "JT0MmZcJ2Vw",
+  "kind": "video",
+  "title": "ChuChu TV Classics - Numbers Song - Learn to Count from 1 to 10 | Nursery Rhymes and Kids Songs",
+  "channel": "ChuChu TV",
+  "durationSec": 278,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, ChuChu TV",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "792,000,000 views on YouTube; matched 'Numbers' in the title"
+  }
+ },
+ {
+  "id": "ad1h8fSqSzw",
+  "kind": "video",
+  "title": "One Two Buckle My Shoe - The Magic Numbers Song",
+  "channel": "ChuChu TV",
+  "durationSec": 147,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, ChuChu TV",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "91,000,000 views on YouTube; matched 'Numbers' in the title"
+  }
+ },
+ {
+  "id": "_R9JK0Zbm0U",
+  "kind": "video",
+  "title": "Numbers Song | Learn To Count from 1-20 at ChuChu TV Number Wonderland | Number Rhymes For Children",
+  "channel": "ChuChu TV",
+  "durationSec": 346,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, ChuChu TV",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "31,000,000 views on YouTube; matched 'Numbers' in the title"
+  }
+ },
+ {
+  "id": "D36fxa0S1mk",
+  "kind": "video",
+  "title": "Ten Little Boys and Girls - Learning Numbers Song - ChuChu TV Number Rhymes & Songs for Babies",
+  "channel": "ChuChu TV",
+  "durationSec": 121,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, ChuChu TV",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "28,000,000 views on YouTube; matched 'Numbers' in the title"
+  }
+ },
+ {
+  "id": "zofywooGGfo",
+  "kind": "video",
+  "title": "Engine Engine Number 9 Nine - Steady Beat songs teaching #9 Kodaly",
+  "channel": "Ms Rachel",
+  "durationSec": 54,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, Ms Rachel",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "CHECK: teaches only the number 9 (steady-beat song). 6,200,000 views on YouTube; matched 'Number' in the title"
+  }
+ },
+ {
+  "id": "5XEN4vtH4Ic",
+  "kind": "video",
+  "title": "ABC Song | Kids Alphabet Review | Super Simple Songs",
+  "channel": "Super Simple Songs",
+  "durationSec": 63,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, Super Simple Songs",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "159,000,000 views on YouTube; matched 'ABC' in the title"
+  }
+ },
+ {
+  "id": "kDdg2M1_EuE",
+  "kind": "video",
+  "title": "The Alphabet Is So Much Fun | Kids Songs | Super Simple Songs",
+  "channel": "Super Simple Songs",
+  "durationSec": 125,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, Super Simple Songs",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "110,000,000 views on YouTube; matched 'Alphabet' in the title"
+  }
+ },
+ {
+  "id": "aEYcmNhz7Uc",
+  "kind": "video",
+  "title": "The Alphabet Chant | Learn And Review Letters | Super Simple Songs",
+  "channel": "Super Simple Songs",
+  "durationSec": 119,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, Super Simple Songs",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "95,000,000 views on YouTube; matched 'Alphabet' in the title"
+  }
+ },
+ {
+  "id": "x7q5JVdPTng",
+  "kind": "video",
+  "title": "The Alphabet Swing | ABC Song for Kids | Super Simple Songs",
+  "channel": "Super Simple Songs",
+  "durationSec": 105,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, Super Simple Songs",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "71,000,000 views on YouTube; matched 'Alphabet' in the title"
+  }
+ },
+ {
+  "id": "j_-t5_c_B8w",
+  "kind": "video",
+  "title": "ABC Boo | Kids Halloween Songs | Super Simple Songs",
+  "channel": "Super Simple Songs",
+  "durationSec": 198,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, Super Simple Songs",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "CHECK: a Halloween ABC song. 66,000,000 views on YouTube; matched 'ABC' in the title"
+  }
+ },
+ {
+  "id": "TdDypyS_5zE",
+  "kind": "video",
+  "title": "Ten In The Bed | Counting Song for Kids | Super Simple Songs",
+  "channel": "Super Simple Songs",
+  "durationSec": 172,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, Super Simple Songs",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "351,000,000 views on YouTube; matched 'Counting' in the title"
+  }
+ },
+ {
+  "id": "xNw1SSz18Gg",
+  "kind": "video",
+  "title": "How Many Fingers? | Kids Songs | Super Simple Songs",
+  "channel": "Super Simple Songs",
+  "durationSec": 182,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, Super Simple Songs",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "301,000,000 views on YouTube; matched 'How Many Fingers' in the title"
+  }
+ },
+ {
+  "id": "Aq4UAss33qA",
+  "kind": "video",
+  "title": "Count And Move (HD) | Counting Song for Kids! | Super Simple Songs",
+  "channel": "Super Simple Songs",
+  "durationSec": 92,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, Super Simple Songs",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "294,000,000 views on YouTube; matched 'Counting' in the title"
+  }
+ },
+ {
+  "id": "pTLtcno5_cY",
+  "kind": "video",
+  "title": "Seven Steps | Counting Song | Super Simple Songs",
+  "channel": "Super Simple Songs",
+  "durationSec": 119,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, Super Simple Songs",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "163,000,000 views on YouTube; matched 'Counting' in the title"
+  }
+ },
+ {
+  "id": "Vr-L6q4vbWU",
+  "kind": "video",
+  "title": "The Bananas Song | Counting Bananas | Super Simple Songs",
+  "channel": "Super Simple Songs",
+  "durationSec": 96,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, Super Simple Songs",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "128,000,000 views on YouTube; matched 'Counting' in the title"
+  }
+ },
+ {
+  "id": "bNg-ZQligKQ",
+  "kind": "video",
+  "title": "ABC Phonics Song | The Singing Walrus | Language Development",
+  "channel": "The Singing Walrus",
+  "durationSec": 325,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, The Singing Walrus",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "28,000,000 views on YouTube; matched 'ABC' in the title"
+  }
+ },
+ {
+  "id": "gRaLPr2_UqE",
+  "kind": "video",
+  "title": "The Singing Walrus | Halloween Songs | When the Sun Goes Down | Phonics Song",
+  "channel": "The Singing Walrus",
+  "durationSec": 241,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, The Singing Walrus",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "CHECK: a Halloween song; phonics is secondary. 8,000,000 views on YouTube; matched 'Phonics' in the title"
+  }
+ },
+ {
+  "id": "g7BpB98MnpI",
+  "kind": "video",
+  "title": "ABC Lullaby | Alphabet Lullaby | The Singing Walrus",
+  "channel": "The Singing Walrus",
+  "durationSec": 173,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, The Singing Walrus",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "6,500,000 views on YouTube; matched 'ABC' in the title"
+  }
+ },
+ {
+  "id": "Kt0nlWkUBJw",
+  "kind": "video",
+  "title": "Write the letter A | Alphabet Writing lesson for children | The Singing Walrus",
+  "channel": "The Singing Walrus",
+  "durationSec": 135,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, The Singing Walrus",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "3,400,000 views on YouTube; matched 'the letter A' in the title"
+  }
+ },
+ {
+  "id": "mSr3XU6mbjU",
+  "kind": "video",
+  "title": "Letter Game | Find the Letter A | The Singing Walrus",
+  "channel": "The Singing Walrus",
+  "durationSec": 146,
+  "topic": "Alphabet",
+  "topics": [
+   "Alphabet"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, The Singing Walrus",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "2,200,000 views on YouTube; matched 'the Letter A' in the title"
+  }
+ },
+ {
+  "id": "D0Ajq682yrA",
+  "kind": "video",
+  "title": "Number song 1-20 for children | Counting numbers | The Singing Walrus",
+  "channel": "The Singing Walrus",
+  "durationSec": 117,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, The Singing Walrus",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "132,000,000 views on YouTube; matched 'Number' in the title"
+  }
+ },
+ {
+  "id": "bGetqbqDVaA",
+  "kind": "video",
+  "title": "Big Numbers Song | Count to 100 Song | The Singing Walrus",
+  "channel": "The Singing Walrus",
+  "durationSec": 239,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, The Singing Walrus",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "124,000,000 views on YouTube; matched 'Numbers' in the title"
+  }
+ },
+ {
+  "id": "DR-cfDsHCGA",
+  "kind": "video",
+  "title": "Counting 1-10 Song | Number Songs for Children | The Singing Walrus",
+  "channel": "The Singing Walrus",
+  "durationSec": 162,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, The Singing Walrus",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "94,000,000 views on YouTube; matched 'Counting' in the title"
+  }
+ },
+ {
+  "id": "wiGEEJLLKd8",
+  "kind": "video",
+  "title": "Number Song 10-20 | Counting from 10-20 | The Singing Walrus",
+  "channel": "The Singing Walrus",
+  "durationSec": 147,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, The Singing Walrus",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "20,000,000 views on YouTube; matched 'Number' in the title"
+  }
+ },
+ {
+  "id": "HkkYaj0m6cg",
+  "kind": "video",
+  "title": "Funky Counting Song | Numbers 1-10 | The Singing Walrus",
+  "channel": "The Singing Walrus",
+  "durationSec": 252,
+  "topic": "Counting",
+  "topics": [
+   "Counting"
+  ],
+  "language": "English",
+  "embeddable": true,
+  "playlistIds": [],
+  "playlistTitles": [],
+  "hidden": false,
+  "source": "library",
+  "extra": {
+   "type_reason": "listed on the channel Videos tab",
+   "availability": "ok",
+   "found_via": "top videos (under 10 min) by views, The Singing Walrus",
+   "source_rows": null,
+   "review_status": "pending",
+   "enabled": false,
+   "age_group": null,
+   "notes": "16,000,000 views on YouTube; matched 'Counting' in the title"
   }
  }
 ]
