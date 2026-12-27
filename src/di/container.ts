@@ -13,8 +13,12 @@ import { SystemClock } from '@/data/system/SystemClock';
 import { OEmbedMetadataProvider } from '@/data/youtube/OEmbedMetadataProvider';
 import { ThumbnailShortDetector } from '@/data/youtube/ThumbnailShortDetector';
 import { AddVideoService } from '@/domain/services/AddVideoService';
+import { GameProgressService } from '@/domain/services/GameProgressService';
 import { LibraryService } from '@/domain/services/LibraryService';
 import { ParentAuthService } from '@/domain/services/ParentAuthService';
+import { PicturesService } from '@/domain/services/PicturesService';
+import { PuzzleProgressService } from '@/domain/services/PuzzleProgressService';
+import { DailyPuzzleService } from '@/domain/services/DailyPuzzleService';
 import { ProgressService } from '@/domain/services/ProgressService';
 import { RecentSearchesService } from '@/domain/services/RecentSearchesService';
 import { ScreenTimeService } from '@/domain/services/ScreenTimeService';
@@ -32,6 +36,10 @@ export function createContainer() {
   const parentAuth = new ParentAuthService(storage, new ExpoHasher(), clock);
   const addVideo = new AddVideoService(library, new OEmbedMetadataProvider(), new ThumbnailShortDetector(), clock);
   const recentSearches = new RecentSearchesService(storage);
+  const gameProgress = new GameProgressService(storage);
+  const pictures = new PicturesService(storage, clock);
+  const puzzles = new PuzzleProgressService(storage);
+  const daily = new DailyPuzzleService(storage, clock);
   const sheets = new SheetService(library, new XlsxSheetCodec(), new PlatformFileGateway(), clock);
 
   return {
@@ -43,7 +51,11 @@ export function createContainer() {
     addVideo,
     sheets,
     recentSearches,
-    init: () => Promise.all([library.init(), settings.init(), progress.init(), screenTime.init(), recentSearches.init()]),
+    gameProgress,
+    pictures,
+    puzzles,
+    daily,
+    init: () => Promise.all([library.init(), settings.init(), progress.init(), screenTime.init(), recentSearches.init(), gameProgress.init(), pictures.init(), puzzles.init(), daily.init()]),
   };
 }
 

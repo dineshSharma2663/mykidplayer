@@ -20,6 +20,8 @@ import { ShortCard } from '../components/ShortCard';
 import { TopicChip } from '../components/TopicChip';
 import { SkyBanner } from '../components/SkyBanner';
 import { VideoCard } from '../components/VideoCard';
+import { DailyPuzzleCard } from '../games/puzzles/DailyPuzzleCard';
+import { useCanPlayGames } from '../hooks/useIsTouchDevice';
 import { useMotion } from '../hooks/useMotion';
 import { useResponsive } from '../hooks/useResponsive';
 import { useStore, useStoreValue } from '../hooks/useStore';
@@ -31,6 +33,7 @@ import { topicStyle } from '../theme/topicStyle';
 type Section =
   | { key: 'explore' }
   | { key: 'chips' }
+  | { key: 'daily' }
   | { key: 'continue'; items: Video[] }
   | { key: 'shorts'; items: Video[] }
   | { key: string; topic: string; items: Video[]; shorts?: boolean };
@@ -60,6 +63,7 @@ export function HomeScreen() {
   const left = useStoreValue(screenTime, minutesLeft);
   const { width, gutter, isPhone } = useResponsive();
   const motion = useMotion();
+  const canPlay = useCanPlayGames();
   const [scrollY] = useState(() => new Animated.Value(0));
 
   // Battery: the hero art and the sky card only animate while they are on screen.
@@ -98,11 +102,12 @@ export function HomeScreen() {
     return [
       { key: 'explore' },
       { key: 'chips' },
+      ...(canPlay ? [{ key: 'daily' as const }] : []),
       { key: 'continue', items: cont },
       { key: 'shorts', items: lib.shorts.slice(0, 20) },
       ...topicRails,
     ];
-  }, [lib, library, prog]);
+  }, [lib, library, prog, canPlay]);
 
   const renderVideo = useCallback(
     (v: Video) => <VideoCard video={v} width={cardW} onPress={openVideo} progress={progressRatio(prog.byId[v.id])} />,
@@ -144,6 +149,12 @@ export function HomeScreen() {
         </View>
       );
     }
+    if (item.key === 'daily')
+      return (
+        <View style={{ paddingHorizontal: gutter, paddingTop: isPhone ? 14 : 18, maxWidth: 640 + gutter * 2 }}>
+          <DailyPuzzleCard />
+        </View>
+      );
     if (item.key === 'continue' && 'items' in item)
       return (
         <Rail

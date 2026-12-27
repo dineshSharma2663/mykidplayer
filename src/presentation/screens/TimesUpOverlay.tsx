@@ -10,7 +10,7 @@ import { PinPad } from '../components/PinPad';
 import { useStore } from '../hooks/useStore';
 import { useTheme } from '../theme/ThemeProvider';
 
-/** Covers the app when today's watch time is used up. A parent can add time with the PIN. */
+/** Covers the app when today's screen time (videos and games) is used up. A parent can add time with the PIN. */
 export function TimesUpOverlay() {
   const t = useTheme();
   const pathname = usePathname();
@@ -23,12 +23,13 @@ export function TimesUpOverlay() {
 
   if (!timesUp) {
     const watching = pathname.startsWith('/watch') || (pathname.startsWith('/short') && pathname !== '/shorts-all');
-    if (!warning || !watching) return null;
+    const playing = pathname.startsWith('/game/');
+    if (!warning || !(watching || playing)) return null;
     return (
       <View pointerEvents="none" style={styles.warnWrap}>
         <View style={[styles.warn, { backgroundColor: t.colors.accents[1], borderRadius: t.radius.pill }]}>
           <AppText variant="label" color="#fff">
-            ⏰ {Math.ceil(remainingSec / 60)} minutes of watching left today
+            ⏰ {Math.ceil(remainingSec / 60)} minutes of {pathname.startsWith('/game/') ? 'playing' : 'watching'} left today
           </AppText>
         </View>
       </View>
@@ -45,7 +46,7 @@ export function TimesUpOverlay() {
               Time’s up for today!
             </AppText>
             <AppText muted center>
-              Great watching! Now it’s time to play, read a book or rest. See you tomorrow!
+              Great job today! Now it’s time to play with toys, read a book or rest. See you tomorrow!
             </AppText>
             <AppButton label="Grown-up: add more time" icon="lock-closed" kind="soft" onPress={() => setStep('pin')} />
           </View>

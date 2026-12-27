@@ -16,7 +16,7 @@ export class SettingsService extends Store<AppSettings & { ready: boolean }> {
 
   async update(patch: Partial<AppSettings>): Promise<void> {
     this.setState(patch);
-    const { themeId, darkMode, calmMode } = this.state;
-    await this.storage.set<AppSettings>(KEY, { themeId, darkMode, calmMode });
+    const { themeId, darkMode, calmMode, voiceAccent } = this.state;
+    await this.storage.set<AppSettings>(KEY, { themeId, darkMode, calmMode, voiceAccent });
   }
 }
