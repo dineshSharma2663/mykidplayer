@@ -12,6 +12,7 @@ import { Centered } from '../components/Centered';
 import { PressableScale } from '../components/PressableScale';
 import { ScreenBackground } from '../components/ScreenBackground';
 import { SwitchRow } from '../components/SwitchRow';
+import { VoiceCard } from '../components/VoiceCard';
 import { useResponsive } from '../hooks/useResponsive';
 import { useStore } from '../hooks/useStore';
 import { useTheme } from '../theme/ThemeProvider';
@@ -65,6 +66,8 @@ export function SettingsScreen() {
             <SwitchRow label="Dark mode" hint="Softer colours for the evening" value={s.darkMode} onChange={(v) => void settings.update({ darkMode: v })} />
             <SwitchRow label="Calm mode" hint="Stops moving clouds, balloons and stars" value={s.calmMode} onChange={(v) => void settings.update({ calmMode: v })} />
           </Card>
+
+          <VoiceCard />
 
           <Card title="Watch time today" emoji="⏰">
             <View style={[styles.meter, { backgroundColor: t.colors.surfaceAlt, borderRadius: t.radius.pill }]}>
